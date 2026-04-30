@@ -40,10 +40,10 @@ class _FlashCardScreenState extends State<FlashCardScreen>
   ];
 
   final List<Color> cardColors = [
-    Color(0xFFFFF3E0),
-    Color(0xFFE3F2FD),
-    Color(0xFFE8F5E9),
-    Color(0xFFFCE4EC),
+    const Color(0xFFFFF3E0),
+    const Color(0xFFE3F2FD),
+    const Color(0xFFE8F5E9),
+    const Color(0xFFFCE4EC),
   ];
 
   int index = 0;
